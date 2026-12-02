@@ -51,4 +51,4 @@ export function acessoDireto(valores: string[], indice: number): string {
 export function quartoPorPercurso(inicio: No | null): string | undefined {
   const quartoNo = avancar(inicio, 3);
   return quartoNo?.valor;
-}n
+}
