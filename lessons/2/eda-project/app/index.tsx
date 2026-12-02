@@ -1,5 +1,4 @@
-// @ts-nocheck
-import { useState } from "react";
+import React, { useState } from "react";
 import {
   Pressable,
   SafeAreaView,
@@ -51,7 +50,7 @@ const INDICADORES: IndicadorEDA[] = [
   },
 ];
 
-  // TODO 2: use espaço antes de "estudantes" e não use espaço nos símbolos.
+// TODO 2: use espaço antes de "estudantes" e não use espaço nos símbolos.
 function formatarValor(valor: number, unidade: UnidadeIndicador): string {
   return unidade === "estudantes" ? `${valor} ${unidade}` : `${valor}${unidade}`;
 }
@@ -86,12 +85,12 @@ export default function Index() {
 
   // TODO 3: filtre os indicadores quando somenteAtencao for true.
   const indicadoresVisiveis = somenteAtencao
-  ? INDICADORES.filter((indicador) => indicador.situacao === "atencao")
-  : INDICADORES;
+    ? INDICADORES.filter((indicador) => indicador.situacao === "atencao")
+    : INDICADORES;
 
-   // TODO 4: alterne com base no valor anterior
+  // TODO 4: alterne com base no valor anterior
   function alternarFiltro(): void {
-        setSomenteAtencao((valorAnterior: any) => !valorAnterior);
+    setSomenteAtencao((valorAnterior) => !valorAnterior);
   }
   
   return (
@@ -113,9 +112,7 @@ export default function Index() {
             </Text>
           </Pressable>
           {/* TODO 5: mostre indicadoresVisiveis.length. */}
-<Text style={styles.contagem}>{indicadoresVisiveis.length} exibidos</Text>
-
-          <Text style={styles.contagem}>{INDICADORES.length} exibidos</Text>
+          <Text style={styles.contagem}>{indicadoresVisiveis.length} exibidos</Text>
         </View>
 
         <View style={styles.lista}>
