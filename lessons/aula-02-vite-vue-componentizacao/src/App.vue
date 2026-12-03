@@ -1,6 +1,7 @@
 <script setup>
 import AppHeader from './components/AppHeader.vue'
 import ProjectCard from './components/ProjectCard.vue'
+import AppFooter from './components/AppFooter.vue'
 </script>
 
 <template>
@@ -11,16 +12,7 @@ import ProjectCard from './components/ProjectCard.vue'
       <ProjectCard />
     </main>
 
-    <footer class="app-footer">
-      <small>Desenvolvimento de Sistemas Web · IFMA · 2026</small>
-    </footer>
+    <AppFooter />
   </div>
 </template>
-
-<style scoped>
-.app-footer {
-  margin-top: 24px;
-  color: #5f6b65;
-}
-</style>
 

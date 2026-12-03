@@ -2,7 +2,7 @@
   <article class="project-card">
     <p class="label">Desafio inicial</p>
     <h2>Problema observado</h2>
-    <p>Como tornar as informações do projeto mais claras para a comunidade?</p>
+    <p>Como facilitar o acesso da comunidade escolar às informações dos projetos do IFMA?</p>
     <button type="button">Marcar interesse</button>
   </article>
 </template>
