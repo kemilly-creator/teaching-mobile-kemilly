@@ -1,9 +1,18 @@
+<script setup>
+defineProps({
+  titulo: { type: String, default: 'Problema observado' },
+  descricao: { type: String, default: 'Como facilitar o acesso da comunidade escolar às informações dos projetos do IFMA?' },
+  interessado: { type: Boolean, default: false }
+})
+const emit = defineEmits(['interesse'])
+</script>
+
 <template>
   <article class="project-card">
     <p class="label">Desafio inicial</p>
-    <h2>Problema observado</h2>
-    <p>Como facilitar o acesso da comunidade escolar às informações dos projetos do IFMA?</p>
-    <button type="button">Marcar interesse</button>
+    <h2>{{ titulo }}</h2>
+    <p>{{ descricao }}</p>
+    <button type="button" :disabled="interessado" @click="emit('interesse')">{{ interessado ? 'Interesse registrado' : 'Marcar interesse' }}</button>
   </article>
 </template>
 
@@ -50,5 +59,6 @@ button:focus-visible {
   outline: 3px solid #f3c623;
   outline-offset: 3px;
 }
+button:disabled { background: #52685a; cursor: default; }
 </style>
 
