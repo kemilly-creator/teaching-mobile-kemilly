@@ -4,15 +4,15 @@
 
 | # | Barreira observada | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
 |---|---|---|---|---|
-| 1 |  |  |  | alta / média / baixa |
-| 2 |  |  |  | alta / média / baixa |
-| 3 |  |  |  | alta / média / baixa |
-| 4 |  |  |  | alta / média / baixa |
+| 1 | Área de toque sem mínimo explícito | Estilo original do filtro de indicadores sem minHeight/minWidth | Pessoas com dificuldades motoras | alta |
+| 2 | Controle sem identificação acessível explícita | Pressable original sem accessibilityRole, accessibilityLabel e accessibilityState | Usuários de leitores de tela | alta |
+| 3 | Sem feedback visual explícito de pressão | Estilo original sem callback pressed | Usuários que precisam de confirmação perceptível | alta |
+| 4 | Cabeçalho sem agrupamento flexível | Ausência de Image local e grupo com flexWrap/gap | Usuários de telas estreitas | média |
 
 ## Duas barreiras que vamos corrigir primeiro
 
-1. 
-2. 
+1. Área mínima de toque.
+2. Identificação acessível dos controles.
 
 ## Perguntas de apoio
 

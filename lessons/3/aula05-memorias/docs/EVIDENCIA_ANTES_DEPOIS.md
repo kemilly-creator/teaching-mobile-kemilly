@@ -2,8 +2,8 @@
 
 - Captura ANTES: `________________`
 - Captura DEPOIS: `________________`
-- Mudança principal: 
-- O que permaneceu igual da Aula 4: 
+- Mudança principal: organização flexível do cabeçalho e controles com feedback, rótulos e área mínima explícita.
+- O que permaneceu igual da Aula 4: dados fictícios, tipos e lógica de seleção e legendas.
 
 
 ## Auditoria estática (03/12/2026)
