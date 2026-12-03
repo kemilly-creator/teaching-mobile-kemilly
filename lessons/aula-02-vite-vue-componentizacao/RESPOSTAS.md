@@ -67,3 +67,18 @@ git log -5 --oneline
 2. AppHeader.vue é um componente porque encapsula a estrutura e o estilo do cabeçalho com responsabilidade própria.
 3. Os três arquivos filhos são importados e usados como tags no template de App.vue.
 4. A rota escolhida é npm, que exige Node.js e dependências instaladas; a execução local ainda está pendente.
+
+## Revalidação estática — 03/12/2026
+
+- [x] Montagem HTML.
+- [x] Entrada Vue.
+- [x] Imports e tags.
+- [x] Templates e estilos scoped.
+- [x] Personalização em cada componente.
+- [x] Botão estático.
+- [x] Manifesto e lockfile coerentes.
+- [x] Plugin Vue configurado.
+
+Resultado: 8/8 verificações estáticas aprovadas. Não equivalem a build ou execução visual.
+
+Nova tentativa de clonar o repositório para execução local falhou por DNS (`Could not resolve host: github.com`). O ambiente dispõe de Node.js 22.16.0 e npm 10.9.2, mas não tem cache npm disponível nem resolução do registry.npmjs.org. O lockfile existe e suas versões diretas foram conferidas. Permanecem pendentes npm ci, build, HMR, console e revisão pela dupla. Nenhum resultado de execução foi presumido. Sem GitHub Actions.
